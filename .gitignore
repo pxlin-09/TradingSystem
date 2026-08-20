@@ -1,0 +1,4 @@
+checkpoints/
+lightning_logs/
+src/__pycache__/
+venv/
